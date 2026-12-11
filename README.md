@@ -7,4 +7,11 @@
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
-| [설비 예지보전 AI 시스템](predictive-maintenance.md) | 고장 데이터 없이 설비별 "정상"을 학습하는 진동 이상탐지 서버와 센서 직수집기. 단독 설계·개발, 제조업체 2곳 적용 | Python · FastAPI · scikit-learn · Modbus TCP |
+| [설비 예지보전 AI 시스템](predictive-maintenance.md) | 고장 데이터 없이 설비별 "정상"을 학습하는 진동 이상탐지 서버와 센서 직수집기. v2 단독 설계·개발, 운영 1곳 · 상용 솔루션 비교 1곳 | Python · FastAPI · scikit-learn · Modbus TCP |
+| [설비 데이터 수집기](iot-collectors.md) | PLC·저울·파일에서 가동 상태와 생산 수량을 모으는 수집기. 업체별 하드코딩을 설정형 구조로 바꿈, 5개 현장 21대 운영 | Java · Spring Boot · Modbus TCP |
+
+## 개인 프로젝트
+
+| 프로젝트 | 설명 | 기술 |
+|---|---|---|
+| [주식 스윙 매매 보조 시스템](stock-analyzer.md) | 전 종목 스캔·매도 신호 실시간 감시·실계좌 대조를 하는 규칙 기반 보조 시스템. 생존 편향을 찾아 상장폐지 포함 12년치로 재검증하고 주력 규칙을 바꾼 과정 (조회 전용, 코드 비공개) | Python · 증권사 API · WebSocket · SQLite |
