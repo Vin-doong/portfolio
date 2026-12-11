@@ -8,7 +8,7 @@
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
 | [설비 예지보전 AI 시스템](predictive-maintenance.md) | 고장 데이터 없이 설비별 "정상"을 학습하는 진동 이상탐지 서버와 센서 직수집기. v2 단독 설계·개발, 운영 1곳 · 상용 솔루션 비교 1곳 | Python · FastAPI · scikit-learn · Modbus TCP |
-| [설비 데이터 수집기](iot-collectors.md) | PLC·저울·파일에서 가동 상태와 생산 수량을 모으는 수집기. 업체별 하드코딩을 설정형 구조로 바꿈, 5개 현장 21대 운영 | Java · Spring Boot · Modbus TCP |
+| [설비 데이터 수집기](iot-collectors.md) | 현장 설비(Modbus TCP · RS-485 · 시리얼)와 파일·DB에서 가동 상태와 생산 데이터를 모으는 수집기. 업체별 하드코딩을 설정형 구조로 재구성, 5개 현장 21대 운영 | Java · Spring Boot · Modbus TCP · OPC UA |
 
 ## 개인 프로젝트
 
