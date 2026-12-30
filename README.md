@@ -7,11 +7,12 @@
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
-| [설비 예지보전 AI 시스템](predictive-maintenance.md) | 고장 데이터 없이 설비별 "정상"을 학습하는 진동 이상탐지 서버와 센서 직수집기. v1·v2 단독 개발, 운영 1곳 · 상용 솔루션 비교 1곳 | Python · FastAPI · scikit-learn · Modbus TCP |
-| [설비 데이터 수집기](iot-collectors.md) | 현장 설비(Modbus TCP · RS-485 · 시리얼)와 파일·DB에서 가동 상태와 생산 데이터를 모으는 수집기. 업체별 하드코딩을 설정형 구조로 재구성, 5개 현장 21대 운영 | Java · Spring Boot · Modbus TCP · OPC UA |
+| [제조업체별 MES 구축](mes.md) | 요구사항 분석부터 개발, 운영 전환, 유지보수까지 담당. 새 버전 6개 업체 담당 · 4곳 운영. 화면 성능 개선과 수량 · Lot 오류 해결 사례 | React · Vite · Java · Spring Boot · MyBatis · MariaDB |
+| [설비 예지보전 AI 시스템](predictive-maintenance.md) | 고장 데이터 없이 설비마다 정상 가동 때의 진동을 학습해 이상을 감지하는 서버와 센서 데이터를 직접 수집하는 프로그램. v1·v2 단독 개발, 운영 1곳 · 상용 솔루션 비교 1곳 | Python · FastAPI · scikit-learn · Modbus TCP |
+| [설비 데이터 수집기](iot-collectors.md) | 현장 설비(Modbus TCP · RS-485 · 시리얼)와 파일·DB에서 가동 상태와 생산 데이터를 모으는 수집기. 업체마다 코드에 직접 작성하던 가동 판단 기준을 설정으로 변경할 수 있도록 개선. 7개 현장 31대 운영 | Java · Spring Boot · Modbus TCP · OPC UA |
 
 ## 개인 프로젝트
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
-| [개인 자산관리 · 매매 판단 보조 시스템](stock-analyzer.md) | 실계좌 대조·공모주·가계부·결산 같은 자산관리와, "오늘이 살 날인가"를 판정하는 단기 매매 판단을 돕는 규칙 기반 CLI. 생존 편향을 찾아 상장폐지 포함 12년치로 재검증하고 "시장이 같이 급락한 날에만 사서 약 1주 보유"로 좁힌 과정 (조회 전용, 코드 비공개) | Python · 증권사 API · WebSocket · SQLite |
+| [개인 자산관리 · 매매 판단 보조 시스템](stock-analyzer.md) | 자산관리(실계좌 대조·공모주·가계부·결산)와 단기 매매 판단을 돕는 규칙 기반 명령줄 프로그램(CLI). 매매 규칙에 따라 오늘이 매수할 날인지 판단하도록 지원. 생존 편향을 발견해 상장폐지 종목까지 포함한 12년 치 자료로 재검증. 매매 조건을 "시장도 함께 급락한 날에만 사서 약 1주 보유"로 좁힌 과정 소개 (조회 전용, 코드 비공개) | Python · 증권사 API · WebSocket · SQLite |
